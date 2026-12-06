@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta hareem khan ="viewport" content="width=device-width, initial-scale=1.0">
+<title>ZENITH EDITS | Offical Website</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --bg: #050505;
+    --card: #101820;
+    --text: #ffffff;
+    --muted: #b0b0b0;
+    --primary: #0066ff;
+    --secondary: #00c8ff;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* NAVBAR */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(8,11,20,.9);
+    backdrop-filter: blur(15px);
+    z-index: 1000;
+    border-bottom: 1px solid #ffffff12;
+}
+
+nav {
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--muted);
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--secondary);
+}
+
+.menu-btn {
+    display: none;
+    font-size: 27px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding-top: 75px;
+    background:
+    radial-gradient(circle at 80% 40%, #8b5cf625, transparent 35%);
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero h3 {
+    color: var(--secondary);
+    font-size: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 7vw, 75px);
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.gradient {
+    background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 18px;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 27px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+    color: white;
+    font-weight: bold;
+    transition: .3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 30px #8b5cf655;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--primary);
+    margin-left: 12px;
+}
+
+/* SECTIONS */
+section {
+    padding: 100px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 50px;
+}
+
+.section-title span {
+    color: var(--primary);
+}
+
+/* ABOUT */
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-box {
+    background: var(--card);
+    padding: 35px;
+    border-radius: 15px;
+    border: 1px solid #ffffff10;
+}
+
+.about-box h3 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.about-box p {
+    color: var(--muted);
+}
+
+.about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.stat {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.stat h2 {
+    color: var(--secondary);
+    font-size: 32px;
+}
+
+/* SKILLS */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.skill {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.skill-info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.progress {
+    height: 9px;
+    background: #273244;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+    border-radius: 20px;
+    transition: width 1.5s ease;
+}
+
+/* PROJECTS */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project-card {
+    background: var(--card);
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #ffffff10;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+}
+
+.project-img {
+    height: 170px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 55px;
+    background: linear-gradient(135deg, #312e81, #164e63);
+}
+
+.project-info {
+    padding: 25px;
+}
+
+.project-info p {
+    color: var(--muted);
+    margin: 12px 0;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    background: #8b5cf622;
+    color: #c4b5fd;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+/* CONTACT */
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+    background: var(--card);
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.contact-box input,
+.contact-box textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 18px;
+    border: 1px solid #374151;
+    background: #080b14;
+    color: white;
+    border-radius: 8px;
+    outline: none;
+    font: inherit;
+}
+
+.contact-box input:focus,
+.contact-box textarea:focus {
+    border-color: var(--primary);
+}
+
+.contact-box textarea {
+    resize: vertical;
+    min-height: 140px;
+}
+
+.contact-box button {
+    width: 100%;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: var(--muted);
+    border-top: 1px solid #ffffff12;
+}
+
+/* ANIMATIONS */
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: .8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #111827;
+        flex-direction: column;
+        text-align: center;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .about-content,
+    .skills-grid,
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    section {
+        padding: 75px 0;
+    }
+
+    .btn-outline {
+        margin: 12px 0 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav class="container">
+        <a href="#home" class="logo">ZENITH<span>EDITS.</span></a>
+
+        <button class="menu-btn" id="menuBtn"
+        aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<<!-- HERO --><style></style>
+<section class="hero" id="home">
+    <div class="container hero-content reveal">
+        <h3>WELCOME TO</h3>
+        <h1>ZENITH <span class="gradient">EDITS</span><br>
+        Beyond The Limits!</h1>
+
+        <p>
+            Welometo ZENITH EDITS! We create amazing Football Edits,Cricket Edits and Cinematic Sports
+ Videos.
+            Joiin our journey and enjoy the best spoarts edits.
+
+        <a
+            href="https://youtube.com/@zenithedits175?si=bXseOJ_bZAvlPC7K"
+                 target="_blank" class="btn">
+        </a>
+        <a href="#projects" class="btn btn-outline">
+            Explore Edits
+        </a>
+    </div>
+</section>
+
+<!-- ABOUT --> <style></style>
+<section id="about">
+    <div class="container">
+        <h2 class="section-title">About <span>ZENITH EDITS</span></h2>
+
+        <div class="about-content reveal">
+            <div class="about-box">
+                <h3>Who Am I?</h3>
+                <p>
+                  Welcome to ZENITH EDITS!
+                  We are passionate about
+create                  
+                  amazing sports edits.
+                  our content includes
+Football Edits  
+                 Cricket Edits, Player
+Highlights       
+                 and Cinematic Videos.
+                 
+                 Our mission is to
+entertain
+                 fan with creative video                
+editing.                  
+                </p>
+            </div>
+
+            <div class="about-stats">
+                <div class="stat">
+                    <h2>2.63k+</h2>
+                    <p>Subscribers</p>
+                </div>
+                <div class="stat">
+                    <h2>10k</h2>
+                    <p>Our Goal</p>
+                </div>
+
+
+                <div class="stat">
+                    <h2>Football</h2>
+                    <p>Edits</p>
+                </div>
+                <div class="stat">
+                    <h2>Circket</h2>
+                    <p>Edits</p>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS --> 
+<section id="skills">
+    <div class="container">
+        <h2 class="section-title">Our <span>Content</span></h2>
+
+        <div class="projects-grid reveal">
+
+          <style>
+            .project-card{
+                background: #101d38;
+                border: 2px solid #0066ff;
+                border-radius: 15px;
+                overflow: hidden;
+                width: 300px;
+                color: white;
+                font-family: Arial;
+            }
+            .project-img{
+                width: 100%;
+                height: 200px;
+                overflow: hidden;
+            }
+            .project-img img{
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+            .project-info{
+                padding: 70px;
+            }
+            
+
+
+          </style>
+        <div class="project-card">
+            <!--PHOTO-->
+                        <div class="project-img">
+                    <video controls>
+                        <source src="1111/ball.mp4.mp4" type="video/mp4">
+                </div>
+     
+            
+               <div class="project-info">
+                        <h3>Football Edits</h3>
+                        <p>
+                            Amazing football Player edits and highlights
+                        </p>
+                        <br>
+                        <a href="https://youtube.com/shorts/Z2Euj4vlZp0?si=xacBQey5topEQqdW"
+                            target="_blank" class="btn">
+                            </a>
+                        Visit Video
+                       
+                        <br>
+                        <a href="https://youtube.com/shorts/J_QbSTCitxU?si=D9uHPQxUmnWTuu_g"
+                            target="_blank" class="btn">
+                            </a>
+                        Visit Video
+                       <br>
+                        <a href="https://youtube.com/shorts/rwXgFz5nsXU?si=yPhrgcdHdQjHIzdv"
+                            target="_blank" class="btn">
+                            </a>
+                        Visit Video
+                           
+                                      <div class="tags">
+                                
+              
+                </div>
+                </div>
+                </div>
+        
+                <div class="projects-grid">
+                    
+          <style>
+            .project-card{
+                background: #101d38;
+                border: 2px solid #0066ff;
+                border-radius: 15px;
+                overflow: hidden;
+                width: 300px;
+                color: white;
+                font-family: Arial;
+            }
+            .project-img{
+                width: 100%;
+                height: 200px;
+                overflow: hidden;
+            }
+            .project-img img{
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+            .project-info{
+                padding: 70px;
+            }
+            
+
+
+
+          </style>
+        <div class="project-card">
+            <!--PHOTO-->
+            <div class="project-img">
+                    <video controls>
+                        <source src="1111/oop.mp4.mp4" type="video/mp4">
+                </div>
+               <div class="project-info">
+                        <h3>Cricket Edits</h3>
+                        <p>
+                            Creative Cricket and player highlights.
+                        </p>
+                        <br>
+                        <br>
+
+                        <a href="https://youtube.com/shorts/10_DsS8UIOI?si=wOFCIODNYLZbuPTU"
+                            target="_blank" class="btn">
+                            </a>
+                       
+                       
+                            Visit Video
+                    
+                     <br>
+
+                        <a href="https://youtube.com/shorts/OQVzI_xKdRA?si=____3YYHUtOaX4rc"
+                            target="_blank" class="btn">
+                            </a>
+                        Visit Video
+                    
+                     <br>
+
+                        <a href="https://youtube.com/shorts/s9nti1av6qg?si=0VVionsmfqR3QA7L"
+                            target="_blank" class="btn">
+                            </a>
+                            Visit Video
+                        </div>
+                        
+                    
+                        
+                        
+                    
+                            
+                    </div>
+            </div>
+
+            
+            
+
+
+
+ <div class="project-card">
+   <div project-img video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover
+        display: block;
+        }
+
+        
+            .project-card{
+                background: #101d38;
+                border: 2px solid #0066ff;
+                border-radius: 15px;
+                overflow: hidden;
+                width: 300px;
+                color: white;
+                font-family: Arial;
+            }
+            .project-img{
+                width: 100%;
+                height: 220px;
+                overflow: hidden;
+                background: #000;
+            }
+            
+            .project-img video{
+                width: 100%;
+                height: 100%;
+                object-fit: contain
+                display: block;
+            }
+            .project-info{
+                padding: 70px;
+            }
+    </div>
+    <div class="project-img">
+                    <video controls>
+                        <source src="1111/wwe.mp4.mp4" type="video/mp4">
+                </div>            <div class="project-info">
+                    <h3>Cinematic Edits</h3>
+<p>Beautiful Cinematic sports video edits.</p>
+                
+            <br>
+              <br>
+                        <a href="https://youtube.com/shorts/MvwKN18YryM?si=nFqzhCBZ599Fq9Ia"
+                            target="_blank" class="btn">
+                            </a>
+                        Visit Video
+
+
+              <br>
+                        <a href="https://youtube.com/shorts/Z2Euj4vlZp0?si=K6YcR_OInsVHTgGk"
+                            target="_blank" class="btn">
+                            </a>
+                            Visit Video
+   <br>
+                        <a href="https://youtube.com/shorts/kc0Y0G5WKmo?si=5fVqHv0N_pCUmEtS"
+                            target="_blank" class="btn">
+                            </a>
+                            Visit Video
+         <div></div></div></div></div></div>
+         
+        </div>
+        </div></div></div></div>
+               
+    
+</section>
+       
+                        
+                        
+                </div>
+                </div>
+                </div> 
+</section>
+
+
+<!-- PROJECTS -->
+ 
+<section id="projects">
+    <div class="container">
+
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="projects-grid">
+
+            <!-- FOOTBALL -->
+             <style>.project-img video {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}</style>
+            <div class="project-card">
+                <div class="project-img">
+                    <video controls>
+                        <source src="1111/football.mp4.mp4" type="video/mp4">
+                </div>
+                <h3>Football Editing</h3>
+                <p>Creative football highlights and player edits.</p>
+            </div>
+
+            <!-- CRICKET -->
+                 <style>.project-img video {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}</style>
+            <div class="project-card">
+                <div class="project-img">
+                    <video controls>
+                        <source src="1111/cinematic.mp4.mp4" type="video/mp4">
+                </div>
+                <h3>Cricket Editing</h3>
+                <p>Cricket highlights and amazing video edits.</p>
+            </div>
+
+            <!-- CINEMATIC -->
+
+    <style>.project-img video {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}</style>
+            <div class="project-card">
+                <div class="project-img">
+                    <video controls>
+                        <source src="1111/cricket.mp4.mp4" type="video/mp4">
+                </div>
+                <h3>Cinematic Editing</h3>
+                <p>Professional style cinematic video projects.</p>
+            </div>
+
+        </div>
+    </div>
+</section>.
+<!-- CONTACT -->
+<section id="contact">
+    <div class="container">
+
+        <h2 class="section-title">
+            Contact <span>Me</span>
+        </h2>
+
+        <div class="about-box">
+
+            <h3>Let's Work Together!</h3>
+
+            <p>
+                I am a Video Editor and Web Developer.
+                For business inquiries and collaborations,
+                feel free to contact me.
+    <p>
+    📧 Gmail:
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=altafqadir244@gmail.com"
+       target="_blank">
+       altafqadir244@gmail.com
+    </a>
+</p>
+
+            <a href="https://youtube.com/@zenithedits175?si=GeFEL_aJ3qe70qMq"
+               target="_blank" class="btn">
+               Visit My YouTube
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<script>
+// MOBILE MENU
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+menuBtn.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+    menuBtn.setAttribute(
+        "aria-expanded",
+        navLinks.classList.contains("show")
+    );
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+    link.addEventListener("click", () => {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+    });
+});
+
+// SCROLL ANIMATION
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+
+            entry.target.querySelectorAll(".progress span")
+                .forEach(bar => {
+                    bar.style.width = bar.dataset.width;
+                });
+        }
+    });
+}, { threshold: 0.15 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
+});
+
+// CONTACT FORM DEMO
+document.getElementById("contactForm")
+.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    document.getElementById("formMessage").textContent =
+        "Thanks! This is a demo form. Connect an email service to receive messages.";
+
+    this.reset();
+});
+</script>
+<!-- FOOTER -->
+ <style>/* FOOTER */
+footer {
+    background: #050505;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+footer h3 {
+    color: #0066ff;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+footer p {
+    color: #b0b0b0;
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .project-img video {
+        height: 200px;
+    }
+
+}</style>
+
+
+<footer>
+    <div class="container">
+        <h3>ZENITH EDITS</h3>
+        <p>Football | Cricket | Cinematic Edits</p>
+        <p>© 2026 ZENITH EDITS. All Rights Reserved.</p>
+    </div>
+</footer>
+
+
+
+</body>
+</html>
